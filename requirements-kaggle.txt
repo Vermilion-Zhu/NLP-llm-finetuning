@@ -1,0 +1,4 @@
+# Keep the PyTorch build provided by the Kaggle GPU image.
+transformers==4.57.6
+peft==0.18.0
+accelerate==1.12.0

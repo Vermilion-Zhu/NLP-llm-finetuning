@@ -1,0 +1,15 @@
+{
+  "seed": 42,
+  "train_limit": 32,
+  "validation_limit": 8,
+  "max_length": 4096,
+  "max_steps": 4,
+  "eval_steps": 2,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 2,
+  "learning_rate": 0.0001,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "lora_modules": ["q_proj", "v_proj"],
+  "gradient_checkpointing": true
+}

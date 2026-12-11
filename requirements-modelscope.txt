@@ -1,0 +1,4 @@
+# Use the PyTorch/CUDA build provided by the ModelScope GPU image (PyTorch >= 2.6).
+transformers==4.57.6
+peft==0.18.0
+accelerate==1.12.0
